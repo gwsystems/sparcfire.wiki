@@ -8,6 +8,5 @@ I used a solenoid to provide the locking mechanism for each swing lid. When the 
 
 <img src="https://github.com/gwsystems/sparcfire/blob/master/docs/solenoid_schematic.png" alt="schematic" width="500"/>
 
-Schematic. Where the motor is a solenoid and the Arduino is a pi.
 
 The solenoid is powered by a 12V source, and a IRFZ44N mosfet. The IRFZ44N mosfet has a Vgs threshold voltage of 2.1V, which enables it to be controlled by a GPIO pin. A diode prevents current stored in the solenoid from flowing the wrong way and damaging circuit components.
