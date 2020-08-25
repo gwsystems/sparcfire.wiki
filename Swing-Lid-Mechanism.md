@@ -1,10 +1,16 @@
-# The swing lid mechanism
+## Overview
+
+Sparcfire uses a swing lid design to sort recyclable and waste items.
+
+When Sparcfire is waiting for an item to be placed inside, each flap is in locked position. Two solenoids hold each lid in place in their unpowered state. The solenoids 
 
 I used a solenoid to provide the locking mechanism for each swing lid. When the solenoid is off, it blocks the lid from swinging, keeping it locked in place. When the solenoid is powered, the core retracts and allows its corresponding lid to swing freely. Heavy items will fall through the unlocked lid by gravity alone. Lighter items such as paper may need assistance from a servo motor which pulls the lid down. Counterweights on each lid help it return to its upright position and re-lock with the solenoids. An overhead camera monitors the process and detects if the item has fallen through the lid.
 
 ## The solenoid lock
 
 <img src="https://github.com/gwsystems/sparcfire/blob/master/docs/solenoid.jpg" alt="solenoid" width="200" style="inline"/>  
+
+Solenoids are linear actuators. They are often used in door latches and other "push-pull" applications. When power is applied to the coil, the core retracts. When power is removed, the core to its extended state.
 
 <img src="https://github.com/gwsystems/sparcfire/blob/master/docs/solenoid_schematic.png" alt="schematic" width="500"/>
 
