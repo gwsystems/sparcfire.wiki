@@ -1,4 +1,4 @@
-Welcome to the sparcfire wiki!
+Welcome to the sparcfire wiki! Use this wiki to read through documentation and installation.
 
 # Table of contents
 - Background
