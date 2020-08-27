@@ -6,6 +6,7 @@ Welcome to the sparcfire wiki! Use this wiki to read through documentation and i
   - Related Work
 - [Sensing]()
   - Computer Vision
+  - Neural nets
   - Passive Infrared (PIR)
   - Bluetooth
   - Wifi
