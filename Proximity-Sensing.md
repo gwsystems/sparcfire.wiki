@@ -8,6 +8,9 @@
 - Vision
 - 3D stereo vision (Kinect)
 
+## PIR
+- [PIR tutorial](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio#:~:text=PIR%20stands%20for%20passive%20infrared.&text=When%20the%20PIR%20motion%20sensor,intruder%20through%20the%20Python%20coding.)
+
 ## Links to check out
 - https://null-byte.wonderhowto.com/how-to/track-wi-fi-devices-connect-them-using-probequest-0186137/
 - https://thepi.io/how-to-use-your-raspberry-pi-as-a-wireless-access-point/
