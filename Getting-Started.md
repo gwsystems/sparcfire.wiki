@@ -1,4 +1,7 @@
 # Installation
+
+Nice [tutorial](https://www.freecodecamp.org/news/how-to-set-up-a-fresh-ubuntu-desktop-using-only-dotfiles-and-bash-scripts/) on set up automation.
+
 Use bash script to set up Pi.
 
 - Helpful bash [guide](https://exercism.io/tracks/bash/resources)
